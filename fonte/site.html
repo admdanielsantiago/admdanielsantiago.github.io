@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Daniel Santiago — Gestor Público, Docente e Pesquisador</title>
-<meta name="version" content="149">
+<meta name="version" content="154">
 <meta name="description" content="Daniel Santiago — gestor público, docente e pesquisador. Inovação, integridade e sustentabilidade na Administração Pública (MPF · 2ª Região).">
 <meta name="theme-color" content="#1b2a4a">
 <meta property="og:type" content="website">
@@ -1624,6 +1624,19 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
  .sb-photos--pal figure{scroll-snap-align:start;}
  .sb-photos--pal img{height:auto;aspect-ratio:4/5;}
 }
+
+.tp-natl-logo{display:block;height:44px!important;width:auto!important;max-width:240px;object-fit:contain;margin:0 0 14px;padding:8px 12px;background:#fff;border-radius:10px;box-sizing:content-box;}
+.tp-natl-logo--sq{height:56px!important;}
+
+.cart-eixo>summary{grid-template-columns:56px 1fr auto 28px;}
+.cart-eixo-icon{display:block;width:56px;height:56px;border-radius:12px;}
+@media (max-width:760px){
+ .cart-eixo>summary{grid-template-columns:44px 1fr 28px;column-gap:12px;}
+ .cart-eixo-icon{width:44px;height:44px;grid-column:1;grid-row:1 / span 2;align-self:start;}
+ .cart-eixo-txt{grid-column:2;grid-row:1;}
+ .cart-eixo-n{grid-column:2;grid-row:2;}
+ .cart-eixo-ico{grid-column:3;grid-row:1;}
+}
 </style>
 </head>
 <body data-page="home">
@@ -2040,7 +2053,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
 <div class="page tp tp-hub" id="page-gestor">
 
   <!-- ═══ PÁGINA DE ENTRADA (hub) — Gestor Público ═══ -->
-  <section class="hm hm-hero tp-hero tp-hero--text">
+  <section class="hm hm-hero tp-hero">
     <div class="hm-wrap">
       <div class="tp-crumb" role="navigation" aria-label="Você está em"><a role="link" tabindex="0" onclick="showPage('home')">Início</a><span aria-hidden="true">›</span><span aria-current="page">Gestor Público</span></div>
       <div class="hm-hero-grid tp-hero-grid">
@@ -2049,6 +2062,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
           <h1>Gestão estratégica no serviço <em>público.</em></h1>
           <p class="hm-lead">Assessor-chefe de Gestão Estratégica do MPF – 2ª Região (Rio de Janeiro). Aqui estão as agendas e os projetos que conduzo.</p>
         </div>
+        <figure class="tp-media"><img src="https://dsantiago.com.br/assets/img/sobre/mpf-gestor-publico.webp" alt="Daniel Santiago de terno no saguão do Ministério Público Federal, ao lado das bandeiras" width="900" height="1200" loading="eager" style="object-position:50% 45%"></figure>
       </div>
     </div>
   </section>
@@ -2114,7 +2128,8 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
       <div class="cart-eixos" id="cart-eixos">
         <details class="cart-eixo" id="eixo-planejamento">
           <summary>
-            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Planejamento estratégico</span><span class="cart-eixo-res">27 iniciativas de sete áreas pactuadas no Plano Tático 2025–2027</span></span>
+            <img class="cart-eixo-icon" src="https://dsantiago.com.br/assets/img/carteira/planejamento-estrategico.webp" alt="" width="160" height="160" loading="lazy">
+            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Planejamento estratégico</span><span class="cart-eixo-res">Definir aonde a organização quer chegar e traduzir isso em prioridades, metas e acompanhamento.</span></span>
             <span class="cart-eixo-n">3 projetos</span>
             <span class="cart-eixo-ico" aria-hidden="true"></span>
           </summary>
@@ -2158,7 +2173,8 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
         </details>
                 <details class="cart-eixo" id="eixo-projetos">
           <summary>
-            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Gestão de projetos</span><span class="cart-eixo-res">Mais da metade dos projetos aprovados entre as procuradorias regionais do MPF</span></span>
+            <img class="cart-eixo-icon" src="https://dsantiago.com.br/assets/img/carteira/gestao-de-projetos.webp" alt="" width="160" height="160" loading="lazy">
+            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Gestão de projetos</span><span class="cart-eixo-res">Tirar ideias do papel com escopo, prazos, responsáveis e entregas acompanhadas do início ao fim.</span></span>
             <span class="cart-eixo-n">6 projetos</span>
             <span class="cart-eixo-ico" aria-hidden="true"></span>
           </summary>
@@ -2195,7 +2211,8 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
         </details>
         <details class="cart-eixo" id="eixo-processos">
           <summary>
-            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Processos e modernização</span><span class="cart-eixo-res">52 processos mapeados com quem usa os serviços</span></span>
+            <img class="cart-eixo-icon" src="https://dsantiago.com.br/assets/img/carteira/processos-e-modernizacao.webp" alt="" width="160" height="160" loading="lazy">
+            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Processos e modernização</span><span class="cart-eixo-res">Entender como o trabalho acontece e redesenhar rotinas para reduzir retrabalho e simplificar serviços.</span></span>
             <span class="cart-eixo-n">4 projetos</span>
             <span class="cart-eixo-ico" aria-hidden="true"></span>
           </summary>
@@ -2250,7 +2267,8 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
         </details>
         <details class="cart-eixo" id="eixo-pessoas">
           <summary>
-            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Pessoas e clima organizacional</span><span class="cart-eixo-res">Programas para membros, servidores, estagiários e cerca de 140 terceirizados</span></span>
+            <img class="cart-eixo-icon" src="https://dsantiago.com.br/assets/img/carteira/pessoas-e-clima.webp" alt="" width="160" height="160" loading="lazy">
+            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Pessoas e clima organizacional</span><span class="cart-eixo-res">Cuidar de como as pessoas chegam, se desenvolvem e convivem no trabalho.</span></span>
             <span class="cart-eixo-n">3 projetos</span>
             <span class="cart-eixo-ico" aria-hidden="true"></span>
           </summary>
@@ -2296,7 +2314,8 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
         </details>
         <details class="cart-eixo" id="eixo-premiacoes">
           <summary>
-            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Premiações</span><span class="cart-eixo-res">De 13 para 29 editais de prêmios monitorados para a instituição</span></span>
+            <img class="cart-eixo-icon" src="https://dsantiago.com.br/assets/img/carteira/premiacoes.webp" alt="" width="160" height="160" loading="lazy">
+            <span class="cart-eixo-txt"><span class="cart-eixo-nome">Premiações</span><span class="cart-eixo-res">Encontrar os prêmios de gestão pública certos e preparar candidaturas que dão visibilidade ao trabalho das equipes.</span></span>
             <span class="cart-eixo-n">3 projetos</span>
             <span class="cart-eixo-ico" aria-hidden="true"></span>
           </summary>
@@ -2475,7 +2494,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
       </div>
       <div class="tp-talks2">
           <article class="tp-talk2">
-            <figure><img src="https://i.ibb.co/VYrqwGbD/unnamed-3.jpg" alt="Daniel Santiago apresentando o compliance da unidade no Encontro de Alinhamento da Estratégia do MPF" width="620" height="348" loading="lazy"></figure>
+            <figure><img src="https://dsantiago.com.br/assets/img/integridade/compliance-integridade-2a-regiao.webp" alt="Daniel Santiago apresentando o compliance da unidade no Encontro de Alinhamento da Estratégia do MPF" width="805" height="911" style="object-position:58% 52%" loading="lazy"></figure>
             <div><h3>Compliance no MPF – 2ª Região (Rio de Janeiro)</h3><p>Encontro de Alinhamento da Estratégia do MPF · Brasília/DF · 2023</p></div>
           </article>
           <article class="tp-talk2">
@@ -2730,7 +2749,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
 <div class="page tp" id="page-sustentabilidade">
 
   <!-- ═══ PÁGINA TEMÁTICA (modelo v91–93) — Sustentabilidade ═══ -->
-  <section class="hm hm-hero tp-hero tp-hero--text">
+  <section class="hm hm-hero tp-hero">
     <div class="hm-wrap">
       <div class="tp-crumb" role="navigation" aria-label="Você está em"><a role="link" tabindex="0" onclick="showPage('gestor')">Gestor Público</a><span aria-hidden="true">›</span><span aria-current="page">Sustentabilidade</span></div>
       <div class="hm-hero-grid tp-hero-grid">
@@ -2744,6 +2763,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             <li><strong>Rede MPF Sustentável</strong><span>Integrante da rede nacional</span></li>
           </ul>
         </div>
+        <figure class="tp-media"><img src="https://dsantiago.com.br/assets/img/sustentabilidade/esg-mpf-bahia.webp" alt="Daniel Santiago diante do painel de um evento sobre ESG do MPF e do Ministério Público da Bahia" width="654" height="639" loading="eager" style="object-position:35% 50%"></figure>
       </div>
     </div>
   </section>
@@ -3116,7 +3136,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
 <div class="page tp tp-hub" id="page-docencia">
 
   <!-- ═══ PÁGINA DE ENTRADA (hub) — Docência ═══ -->
-  <section class="hm hm-hero tp-hero tp-hero--text">
+  <section class="hm hm-hero tp-hero">
     <div class="hm-wrap">
       <div class="tp-crumb" role="navigation" aria-label="Você está em"><a role="link" tabindex="0" onclick="showPage('home')">Início</a><span aria-hidden="true">›</span><span aria-current="page">Docência</span></div>
       <div class="hm-hero-grid tp-hero-grid">
@@ -3125,6 +3145,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
           <h1>Formação de pessoas na gestão <em>pública.</em></h1>
           <p class="hm-lead">Cursos, palestras, mentorias e bancas avaliadoras sobre gestão pública, inovação, integridade e carreira.</p>
         </div>
+        <figure class="tp-media"><img src="https://dsantiago.com.br/assets/img/docencia/conversa-poltronas.webp" alt="Daniel Santiago sentado em uma poltrona, antes de uma conversa em uma unidade do MPF" width="1100" height="825" loading="eager" style="object-position:66% 50%"></figure>
       </div>
     </div>
   </section>
@@ -3154,7 +3175,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
           <h1>Avaliador dos prêmios que reconhecem a inovação <em>pública.</em></h1>
           <p class="hm-lead">Integro bancas e comitês que selecionam os melhores projetos de inovação de órgãos públicos de todo o país, em premiações nacionais e estaduais.</p>
         </div>
-        <figure class="tp-media"><img src="https://i.ibb.co/RpGgWvtc/download-7.jpg" alt="Daniel Santiago, ao centro, com outros avaliadores durante uma sessão de banca" loading="lazy"></figure>
+        <figure class="tp-media"><img src="https://dsantiago.com.br/assets/img/bancas/sessao-de-banca.webp" alt="Daniel Santiago, ao centro, com outros avaliadores durante uma sessão de banca" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -3171,6 +3192,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
       <div class="tp-natl">
           <article class="tp-natl-row">
             <div class="tp-natl-about">
+              <img class="tp-natl-logo" src="https://dsantiago.com.br/assets/img/bancas/concurso-inovacao-enap-30.webp" alt="Logo do 30º Concurso Inovação no Setor Público 2026" width="400" height="192" loading="lazy">
               <p class="tp-meta">Escola Nacional de Administração Pública · ENAP</p>
               <h3>Concurso Inovação no Setor Público</h3>
               <p>Criado em 1996, é uma das premiações de inovação mais antigas do setor público brasileiro e chega à 30ª edição em 2026. Reúne iniciativas dos governos federal, estaduais e municipais.</p>
@@ -3184,6 +3206,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
           </article>
           <article class="tp-natl-row">
             <div class="tp-natl-about">
+              <img class="tp-natl-logo tp-natl-logo--sq" src="https://dsantiago.com.br/assets/img/bancas/conexao-inovacao-publica.webp" alt="Logo da Conexão Inovação Pública" width="405" height="489" loading="lazy">
               <p class="tp-meta">Rede Conexão Inovação Pública</p>
               <h3>Prêmio Conexão Inova e Convergência</h3>
               <p>Reconhece projetos, laboratórios e pesquisas de inovação de órgãos de todos os Poderes, no Brasil e nos países lusófonos. É entregue no Convergência, o encontro nacional da rede.</p>
@@ -3391,7 +3414,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
         <article class="tp-proj tp-ment-main">
           <div class="tp-ment-id">
           <div class="tp-ment-head">
-            <img src="https://i.ibb.co/cXR0R4t4/images.png" alt="Logo da Motriz" width="225" height="225" loading="lazy">
+            <img src="https://dsantiago.com.br/assets/img/mentoria/motriz.webp" alt="Logo da Motriz" width="225" height="225" loading="lazy">
             <p class="tp-status tp-status--prog">Voluntário · 2021 e 2025</p>
           </div>
           <h3>Programa Trainee de Gestão Pública</h3>
@@ -3971,7 +3994,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
       </div>
       <div class="tp-jgrid">
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/jkkH17H3/unnamed-1.png" alt="Capa: Cadernos Gestão Pública e Cidadania" width="300" height="361" loading="lazy" style="--r:0.831"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/cadernos-gestao-publica-cidadania.webp" alt="Capa: Cadernos Gestão Pública e Cidadania" width="420" height="588" loading="lazy" style="--r:0.714"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2026</p>
               <h3>Cadernos Gestão Pública e Cidadania</h3>
@@ -3980,7 +4003,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/N67MpbRt/unnamed-2.png" alt="Capa: Administração Pública e Gestão Social" width="1280" height="1828" loading="lazy" style="--r:0.700"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/apgs.webp" alt="Capa: Administração Pública e Gestão Social" width="420" height="594" loading="lazy" style="--r:0.707"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2025 e 2026</p>
               <h3>Administração Pública e Gestão Social</h3>
@@ -3989,7 +4012,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><div class="tp-jcover-css" role="img" aria-label="Capa: Boletim Científico da ESMPU"><span>Boletim<br>Científico</span><small>ESMPU</small></div></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/boletim-cientifico-esmpu.webp" alt="Capa: Boletim Científico da ESMPU" width="420" height="598" loading="lazy" style="--r:0.702"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2026</p>
               <h3>Boletim Científico da ESMPU</h3>
@@ -3998,7 +4021,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/QjXQRSzN/unnamed.jpg" alt="Capa: Revista de Administração, Sociedade e Inovação" width="1280" height="1541" loading="lazy" style="--r:0.831"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/rasi.webp" alt="Capa: Revista de Administração, Sociedade e Inovação" width="420" height="595" loading="lazy" style="--r:0.706"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2025 e 2026</p>
               <h3>Revista de Administração, Sociedade e Inovação</h3>
@@ -4007,7 +4030,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/qYmRDQw5/unnamed-4.png" alt="Capa: Revista Gestão Organizacional" width="589" height="842" loading="lazy" style="--r:0.700"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/revista-gestao-organizacional.webp" alt="Capa: Revista Gestão Organizacional" width="420" height="594" loading="lazy" style="--r:0.707"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2025 e 2026</p>
               <h3>Revista Gestão Organizacional</h3>
@@ -4016,7 +4039,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/Lh6R378D/unnamed-3.png" alt="Capa: Revista Visão: Gestão Organizacional" width="350" height="500" loading="lazy" style="--r:0.700"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/visao-gestao-organizacional.webp" alt="Capa: Revista Visão: Gestão Organizacional" width="420" height="570" loading="lazy" style="--r:0.737"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2023 e 2025</p>
               <h3>Revista Visão: Gestão Organizacional</h3>
@@ -4025,7 +4048,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/nNWmTfnw/unnamed.png" alt="Capa: Revista Controladoria e Gestão" width="351" height="423" loading="lazy" style="--r:0.830"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/controladoria-e-gestao.webp" alt="Capa: Revista Controladoria e Gestão" width="420" height="594" loading="lazy" style="--r:0.707"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Revista · 2026</p>
               <h3>Revista Controladoria e Gestão</h3>
@@ -4034,7 +4057,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-jcard">
-            <div class="tp-jshelf"><img src="https://i.ibb.co/5hSygsw9/Captura-de-tela-2026-05-22-120952.png" alt="Capa: 36º ENANGRAD" width="481" height="422" loading="lazy" style="--r:1.140"></div>
+            <div class="tp-jshelf"><img src="https://dsantiago.com.br/assets/img/revistas/enangrad-36.webp" alt="Capa: 36º ENANGRAD" width="800" height="359" loading="lazy" style="--r:2.228"></div>
             <div class="tp-jbody">
               <p class="tp-meta">Evento · 2025</p>
               <h3>36º ENANGRAD</h3>
@@ -4112,7 +4135,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
         </div>
         <div class="tp-mosaic" aria-hidden="true">
           <img class="tp-mo-1" src="https://dsantiago.com.br/assets/img/premios/inac-2026.webp" alt="" loading="lazy">
-          <img class="tp-mo-2" src="https://i.ibb.co/KxdVvyq5/download-4.jpg" alt="" loading="lazy">
+          <img class="tp-mo-2" src="https://dsantiago.com.br/assets/img/premios/conexao-inova-6-primeiro-lugar.webp" alt="" loading="lazy">
           <span class="tp-mo-3" style="--bg:url('https://i.ibb.co/B7N56ZF/eac18af2-69b4-44a0-a3f9-6d0a2a5f8c5f.png')"><img src="https://i.ibb.co/B7N56ZF/eac18af2-69b4-44a0-a3f9-6d0a2a5f8c5f.png" alt="" loading="lazy"></span>
           <span class="tp-stack-tag"><strong>22</strong>reconhecimentos</span>
         </div>
@@ -4146,7 +4169,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-prize">
-            <span class="tp-pmedia"><img src="https://i.ibb.co/KxdVvyq5/download-4.jpg" alt="Daniel Santiago com o certificado e o troféu do 6º Prêmio Conexão Inova" loading="lazy" style="object-position:center 28%"></span>
+            <span class="tp-pmedia"><img src="https://dsantiago.com.br/assets/img/premios/conexao-inova-6-primeiro-lugar.webp" alt="Daniel Santiago com o certificado e o troféu do 6º Prêmio Conexão Inova" loading="lazy" style="object-position:center 28%"></span>
             <div class="tp-pbody">
               <p class="tp-ppos"><svg class="mdl mdl-1" viewBox="0 0 24 24" role="img" aria-label="1º lugar"><path class="mdl-r" d="M7.5 2.5h3.2L12 7.6l1.3-5.1h3.2L14 10"/><circle cx="12" cy="15.2" r="6.3"/><text x="12" y="17.9" text-anchor="middle">1</text></svg><span>1º lugar</span></p>
               <h3>6º Prêmio Conexão Inova <span>· 2026</span></h3>
@@ -4156,7 +4179,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-prize">
-            <span class="tp-pmedia tp-pmedia--txt" aria-hidden="true"><strong>2º</strong><span>7º Prêmio Judiciário Exponencial</span></span>
+            <span class="tp-pmedia"><img src="https://dsantiago.com.br/assets/img/premios/judiciario-exponencial-2026.webp" alt="Pódio do 7º Prêmio Judiciário Exponencial, com a equipe do MPF ao lado do painel de 2º lugar" width="1200" height="875" loading="lazy" style="object-position:22% 50%"></span>
             <div class="tp-pbody">
               <p class="tp-ppos"><svg class="mdl mdl-2" viewBox="0 0 24 24" role="img" aria-label="2º lugar"><path class="mdl-r" d="M7.5 2.5h3.2L12 7.6l1.3-5.1h3.2L14 10"/><circle cx="12" cy="15.2" r="6.3"/><text x="12" y="17.9" text-anchor="middle">2</text></svg><span>2º lugar</span></p>
               <h3>7º Prêmio Judiciário Exponencial <span>· 2026</span></h3>
@@ -4176,7 +4199,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-prize">
-            <span class="tp-pmedia"><img src="https://i.ibb.co/fY6xkMQj/download-5.jpg" alt="Daniel Santiago com o certificado e o troféu do Prêmio Judiciário Exponencial" loading="lazy" style="object-position:center 30%"></span>
+            <span class="tp-pmedia"><img src="https://dsantiago.com.br/assets/img/premios/judiciario-exponencial-2025.webp" alt="Daniel Santiago, ao centro, com o certificado da menção honrosa do Prêmio Judiciário Exponencial 2025" loading="lazy" style="object-position:center 30%"></span>
             <div class="tp-pbody">
               <p class="tp-ppos"><svg class="mdl mdl-h" viewBox="0 0 24 24" role="img" aria-label="Menção honrosa"><path d="M12 3.2l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L12 16.6 6.7 19.5l1.1-5.9L3.4 9.5l6-.8z"/></svg><span>Menção honrosa</span></p>
               <h3>6º Prêmio Judiciário Exponencial <span>· 2025</span></h3>
@@ -4186,7 +4209,7 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             </div>
           </article>
           <article class="tp-prize">
-            <span class="tp-pmedia tp-pmedia--fit" style="--bg:url('https://i.ibb.co/Q33vwgvc/download-6.jpg')"><img src="https://i.ibb.co/Q33vwgvc/download-6.jpg" alt="Equipe premiada no 5º Prêmio Conexão Inova" loading="lazy"></span>
+            <span class="tp-pmedia tp-pmedia--fit" style="--bg:url('https://dsantiago.com.br/assets/img/premios/conexao-inova-5-equipe.webp')"><img src="https://dsantiago.com.br/assets/img/premios/conexao-inova-5-equipe.webp" alt="Equipe premiada no 5º Prêmio Conexão Inova" loading="lazy" style="object-position:center 28%"></span>
             <div class="tp-pbody">
               <p class="tp-ppos"><svg class="mdl mdl-2" viewBox="0 0 24 24" role="img" aria-label="2º lugar"><path class="mdl-r" d="M7.5 2.5h3.2L12 7.6l1.3-5.1h3.2L14 10"/><circle cx="12" cy="15.2" r="6.3"/><text x="12" y="17.9" text-anchor="middle">2</text></svg><span>2º lugar</span></p>
               <h3>5º Prêmio Conexão Inova <span>· 2025</span></h3>
@@ -4214,12 +4237,12 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             <a href="https://lh3.googleusercontent.com/pw/AP1GczMltKBLpAV8hPSfUoMmUSOIkW7JvgM1vr4TzW2alMv0m-2YfGLClhoYdpsglXwZNjXESiyAlO1mocxlFpDr33OejTW4DxMCHJr85I8UgFqMG7j9D3LE" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Certificação de Ofícios do MPF 2019"><img src="https://lh3.googleusercontent.com/pw/AP1GczMltKBLpAV8hPSfUoMmUSOIkW7JvgM1vr4TzW2alMv0m-2YfGLClhoYdpsglXwZNjXESiyAlO1mocxlFpDr33OejTW4DxMCHJr85I8UgFqMG7j9D3LE" alt="Certificação de Ofícios do MPF 2019" loading="lazy"></a>
             <figcaption><span class="tp-gtag">2019 · 17 ofícios</span><strong>Certificação de Ofícios do MPF</strong><span>Gabinetes de procuradores</span></figcaption>
           </figure>
-          <figure class="tp-gitem" style="--r:1.433">
-            <a href="https://i.ibb.co/n84LCqmL/unnamed-5.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Certificado Ouro de Desempenho do MPF 2019"><img src="https://i.ibb.co/n84LCqmL/unnamed-5.png" alt="Certificado Ouro de Desempenho do MPF 2019" loading="lazy"></a>
+          <figure class="tp-gitem" style="--r:1.374">
+            <a href="https://dsantiago.com.br/assets/img/premios/certificado-ouro-2019.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Certificado Ouro de Desempenho do MPF 2019"><img src="https://dsantiago.com.br/assets/img/premios/certificado-ouro-2019.webp" alt="Certificado Ouro de Desempenho do MPF 2019" loading="lazy"></a>
             <figcaption><span class="tp-gtag">2019 · Selo Ouro</span><strong>Certificação de Desempenho</strong><span>Áreas administrativas</span></figcaption>
           </figure>
-          <figure class="tp-gitem" style="--r:1.433">
-            <a href="https://i.ibb.co/j9RZtv8T/unnamed-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Certificado Ouro de Desempenho do MPF 2016"><img src="https://i.ibb.co/j9RZtv8T/unnamed-1.jpg" alt="Certificado Ouro de Desempenho do MPF 2016" loading="lazy"></a>
+          <figure class="tp-gitem" style="--r:1.360">
+            <a href="https://dsantiago.com.br/assets/img/premios/certificado-ouro-2016.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Certificado Ouro de Desempenho do MPF 2016"><img src="https://dsantiago.com.br/assets/img/premios/certificado-ouro-2016.webp" alt="Certificado Ouro de Desempenho do MPF 2016" loading="lazy"></a>
             <figcaption><span class="tp-gtag">2016 · Selo Ouro</span><strong>Certificação de Desempenho</strong><span>Áreas administrativas</span></figcaption>
           </figure>
         </div>
@@ -4254,20 +4277,20 @@ footer.ft-slim .ft-note{flex-basis:100%;max-width:none;margin:.2rem 0 0;padding-
             <a href="https://lh3.googleusercontent.com/pw/AP1GczPjmpcOZlgzx2UXSstZuE5C1-opQJSudmWwog8EoH-t2hr44pMrZfjS4baAqt9Q42QVAekcm3MxwOWwZaDOxSHoZ1q4QsQ6EVSkySQYRIRssq2LwS3v" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Certificado Diamante de Reconhecimento e Aplauso do CRA-RJ"><img src="https://lh3.googleusercontent.com/pw/AP1GczPjmpcOZlgzx2UXSstZuE5C1-opQJSudmWwog8EoH-t2hr44pMrZfjS4baAqt9Q42QVAekcm3MxwOWwZaDOxSHoZ1q4QsQ6EVSkySQYRIRssq2LwS3v" alt="Certificado Diamante de Reconhecimento e Aplauso do CRA-RJ" loading="lazy"></a>
             <figcaption><span class="tp-gtag">CRA-RJ · ago/2023</span><strong>Certificado Diamante de Reconhecimento e Aplauso</strong><span>Jubileu de Diamante, 60 anos da regulamentação da profissão</span></figcaption>
           </figure>
-          <figure class="tp-gitem" style="--r:1.414">
-            <a href="https://i.ibb.co/RJTSdS6/download.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Moção de Agradecimento do CRA-RJ"><img src="https://i.ibb.co/RJTSdS6/download.png" alt="Moção de Agradecimento do CRA-RJ" loading="lazy"></a>
+          <figure class="tp-gitem" style="--r:1.408">
+            <a href="https://dsantiago.com.br/assets/img/premios/mocao-cra-rj-2023.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Moção de Agradecimento do CRA-RJ"><img src="https://dsantiago.com.br/assets/img/premios/mocao-cra-rj-2023.webp" alt="Moção de Agradecimento do CRA-RJ" loading="lazy"></a>
             <figcaption><span class="tp-gtag">CRA-RJ · jan/2023</span><strong>Moção de Agradecimento</strong><span>Membro da Comissão Especial de Empreendedorismo</span></figcaption>
           </figure>
-          <figure class="tp-gitem" style="--r:1.496">
-            <a href="https://i.ibb.co/FbZmgCdL/download.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Diploma de Mérito Regional dos Escoteiros do Rio de Janeiro"><img src="https://i.ibb.co/FbZmgCdL/download.jpg" alt="Diploma de Mérito Regional dos Escoteiros do Rio de Janeiro" loading="lazy"></a>
+          <figure class="tp-gitem" style="--r:1.429">
+            <a href="https://dsantiago.com.br/assets/img/premios/diploma-merito-regional-escoteiros-2016.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Diploma de Mérito Regional dos Escoteiros do Rio de Janeiro"><img src="https://dsantiago.com.br/assets/img/premios/diploma-merito-regional-escoteiros-2016.webp" alt="Diploma de Mérito Regional dos Escoteiros do Rio de Janeiro" loading="lazy"></a>
             <figcaption><span class="tp-gtag">Escoteiros RJ · mar/2016</span><strong>Diploma de Mérito Regional</strong><span>Serviços prestados ao Movimento Escoteiro</span></figcaption>
           </figure>
-          <figure class="tp-gitem" style="--r:0.708">
-            <a href="https://i.ibb.co/1ty2F9gN/download-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Carta de elogio pelo Mutirão Pioneiro de Minas Gerais"><img src="https://i.ibb.co/1ty2F9gN/download-1.jpg" alt="Carta de elogio pelo Mutirão Pioneiro de Minas Gerais" loading="lazy"></a>
+          <figure class="tp-gitem" style="--r:0.710">
+            <a href="https://dsantiago.com.br/assets/img/premios/carta-elogio-mutirao-pioneiro-2011.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Carta de elogio pelo Mutirão Pioneiro de Minas Gerais"><img src="https://dsantiago.com.br/assets/img/premios/carta-elogio-mutirao-pioneiro-2011.webp" alt="Carta de elogio pelo Mutirão Pioneiro de Minas Gerais" loading="lazy"></a>
             <figcaption><span class="tp-gtag">Escoteiros RJ · ago/2011</span><strong>Carta de Elogio</strong><span>Delegação fluminense no Mutirão Pioneiro de MG</span></figcaption>
           </figure>
-          <figure class="tp-gitem" style="--r:0.708">
-            <a href="https://i.ibb.co/vCv1jBVs/download-2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Carta de elogio pela representação no Campeonato Mundial de Judô"><img src="https://i.ibb.co/vCv1jBVs/download-2.jpg" alt="Carta de elogio pela representação no Campeonato Mundial de Judô" loading="lazy"></a>
+          <figure class="tp-gitem" style="--r:0.714">
+            <a href="https://dsantiago.com.br/assets/img/premios/carta-elogio-judo-2007.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Carta de elogio pela representação no Campeonato Mundial de Judô"><img src="https://dsantiago.com.br/assets/img/premios/carta-elogio-judo-2007.webp" alt="Carta de elogio pela representação no Campeonato Mundial de Judô" loading="lazy"></a>
             <figcaption><span class="tp-gtag">Escoteiros RJ · set/2007</span><strong>Carta de Elogio</strong><span>Representação no Campeonato Mundial de Judô</span></figcaption>
           </figure>
       </div>
